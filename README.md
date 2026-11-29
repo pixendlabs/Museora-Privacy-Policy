@@ -1,27 +1,32 @@
 Museora Privacy Policy
 ======================
 
-Last updated: November 28, 2026
+Last updated: November 29, 2026
 
 Museora ("the Application", "We", "Us") is an Apple TV app that shows a curated gallery of public-domain artworks on your television. This Privacy Policy explains what information the Application handles and what it does not. In short: **there is no account, no analytics and no advertising, and your settings stay on your Apple TV.**
 
 Your gallery and settings
 -------------------------
 
--   Your favorites, playlists, gallery settings, chosen frame and display protection history are stored **only on your Apple TV**. They are not sent to us or to anyone else.
--   Museora does not use the camera, microphone, location, contacts or any other personal data on your device.
+-   Your favorites, playlists, gallery settings, chosen frame and screen care history are stored **only on your Apple TV**. They are not sent to us or to anyone else.
+-   Museora does not use the camera, microphone, contacts or any other personal data on your device.
+
+Weather (optional)
+------------------
+
+If you turn on **Weather** in Settings, Museora asks for permission to use your Apple TV's **approximate location** and sends it to **Apple Weather (WeatherKit)** only to get the current local conditions. The location is not stored by Museora, not sent to us or to any other party, and not used for anything else. Weather is off by default; you can turn it off, or withdraw location access in the Apple TV Settings, at any time.
 
 Artwork images
 --------------
 
-The 30 Essentials artworks and all preview images are installed with the Application. Full-resolution images of the other artworks are downloaded when you first view them through Apple's On-Demand Resources service, which is operated by Apple as part of the App Store. These downloads contain only artwork images and send no personal information.
+The 34 artworks of the Free Selection and all preview images are installed with the Application. Full-resolution images of the artworks in artist packs are downloaded when you first view them through Apple's On-Demand Resources service, which is operated by Apple as part of the App Store. These downloads contain only artwork images and send no personal information.
 
-Artwork images and their descriptions come from public open-access programmes of The Metropolitan Museum of Art, the National Gallery of Art (Washington) and The Cleveland Museum of Art. Museora does not connect to these museums' servers while you use it.
+Artwork images and their descriptions come from public open-access programmes of museums (such as The Metropolitan Museum of Art, the National Gallery of Art in Washington and The Cleveland Museum of Art), Wikimedia Commons and Wikidata. Museora does not connect to these servers while you use it.
 
 Purchases
 ---------
 
-**RevenueCat** manages the one-time "Lifetime Pro" purchase. It receives an anonymous app user identifier, your App Store purchase information and basic device information (such as the operating system version) to confirm that Lifetime Pro is unlocked. Your gallery, favorites and playlists are never sent to RevenueCat. Museora does not receive your payment details; the purchase is processed by Apple.
+**RevenueCat** manages the one-time artist pack purchases. It receives an anonymous app user identifier, your App Store purchase information and basic device information (such as the operating system version) to confirm which packs are unlocked. Your gallery, favorites and playlists are never sent to RevenueCat. Museora does not receive your payment details; the purchase is processed by Apple.
 
 No analytics, no advertising
 ----------------------------
@@ -31,12 +36,12 @@ Museora contains no analytics, crash reporting or advertising SDK. It does not u
 These providers process data on our behalf under their own privacy terms:
 
 -   RevenueCat: https://www.revenuecat.com/privacy
--   Apple: https://www.apple.com/legal/privacy/
+-   Apple (App Store, On-Demand Resources, Apple Weather): https://www.apple.com/legal/privacy/
 
 What we do not collect
 ----------------------
 
-We do not ask for your name, e-mail address, phone number, contacts, location, photos or any account. We do not sell your data and we do not use it for advertising.
+We do not ask for your name, e-mail address, phone number, contacts, photos or any account. Approximate location is used only for the optional Weather feature, as described above, and is never collected by us. We do not sell your data and we do not use it for advertising.
 
 Retention
 ---------

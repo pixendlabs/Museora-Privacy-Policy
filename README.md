@@ -1,9 +1,9 @@
 Museora Privacy Policy
 ======================
 
-Last updated: November 29, 2026
+Last updated: December 1, 2026
 
-Museora ("the Application", "We", "Us") is an Apple TV app that shows a curated gallery of public-domain artworks on your television. This Privacy Policy explains what information the Application handles and what it does not. In short: **there is no account, no analytics and no advertising, and your settings stay on your Apple TV.**
+Museora ("the Application", "We", "Us") is an Apple TV app that shows a curated gallery of public-domain artworks on your television. This Privacy Policy explains what information the Application handles and what it does not. In short: **there is no account, no analytics and no advertising, and your settings stay on your Apple TV.** Anonymous crash reports help us fix bugs.
 
 Your gallery and settings
 -------------------------
@@ -28,14 +28,20 @@ Purchases
 
 **RevenueCat** manages the one-time artist pack purchases. It receives an anonymous app user identifier, your App Store purchase information and basic device information (such as the operating system version) to confirm which packs are unlocked. Your gallery, favorites and playlists are never sent to RevenueCat. Museora does not receive your payment details; the purchase is processed by Apple.
 
+Crash reports
+-------------
+
+If the Application crashes, **Firebase Crashlytics** (Google) receives a crash report: the stack trace, the app version, the Apple TV model and operating system version, and a random installation identifier. Crash reports contain no name, location, settings, favorites or purchase details, are not linked to your identity and are used only to find and fix bugs. Crashlytics keeps crash reports for 90 days.
+
 No analytics, no advertising
 ----------------------------
 
-Museora contains no analytics, crash reporting or advertising SDK. It does not use the advertising identifier (IDFA) and does not track you across other companies' apps or websites.
+Museora contains no analytics or advertising SDK (Firebase Analytics is not included). It does not use the advertising identifier (IDFA) and does not track you across other companies' apps or websites.
 
 These providers process data on our behalf under their own privacy terms:
 
 -   RevenueCat: https://www.revenuecat.com/privacy
+-   Google (Firebase Crashlytics): https://firebase.google.com/support/privacy
 -   Apple (App Store, On-Demand Resources, Apple Weather): https://www.apple.com/legal/privacy/
 
 What we do not collect
@@ -46,7 +52,7 @@ We do not ask for your name, e-mail address, phone number, contacts, photos or a
 Retention
 ---------
 
-Purchase records are retained by RevenueCat and Apple under their policies. Information stored on your Apple TV is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
+Purchase records are retained by RevenueCat and Apple under their policies; crash reports are deleted by Firebase Crashlytics after 90 days. Information stored on your Apple TV is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
 
 Security
 --------
